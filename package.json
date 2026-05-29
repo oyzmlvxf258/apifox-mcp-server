@@ -1,0 +1,56 @@
+{
+  "name": "apifox-mcp-server",
+  "version": "2.0.0",
+  "description": "MCP Server for Apifox — 55 tools covering API management, testing, WebSocket, code generation, and more. The most comprehensive Apifox MCP integration available.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "apifox-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "apifox",
+    "api",
+    "api-management",
+    "api-testing",
+    "postman",
+    "swagger",
+    "openapi",
+    "claude",
+    "cursor",
+    "ai-coding",
+    "model-context-protocol"
+  ],
+  "author": "oyzmlvxf258",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oyzmlvxf258/apifox-mcp-server.git"
+  },
+  "homepage": "https://github.com/oyzmlvxf258/apifox-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/oyzmlvxf258/apifox-mcp-server/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  }
+}
